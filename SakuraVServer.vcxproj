@@ -139,6 +139,7 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="Method.cpp" />
     <ClCompile Include="SakuraVServer.cpp" />
     <ClCompile Include="Send_Recv.cpp" />
   </ItemGroup>

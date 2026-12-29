@@ -4,6 +4,8 @@
 #include <windows.h>
 #include <iostream>
 #include <string>
+#include <fstream>
+constexpr int CHUNK = 64 * 1024;
 
 #pragma comment(lib,"ws2_32.lib")
 

@@ -68,6 +68,7 @@ void Connect() {
 		WSACleanup();
 		return;
 	}
+    
 
 	std::cout << "连接成功! 恭喜主人" << std::endl;
 	std::cout << "请输入指令:" << std::endl;
@@ -96,6 +97,11 @@ void Connect() {
                 }
             }
         }
+		else if (command == "takephoto") {
+			std::string recv = "";
+			SendFrame(cli, "takephoto");
+			
+		}
         else if (command == "systeminfo") {
             SendFrame(cli, "systeminfo");
             std::string recv;
@@ -137,6 +143,7 @@ void Connect() {
                 break;
             }
         }
+        
         else if (command == "poweroff") {
             SendFrame(cli, "poweroff");
             i = RecvFrame(cli, recv);
